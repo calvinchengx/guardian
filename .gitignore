@@ -1,0 +1,22 @@
+# Cargo
+/target
+**/*.rs.bk
+
+# Debug symbols (Windows)
+*.pdb
+
+# Environment / secrets
+.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor / tooling (local)
+.idea/
+*.swp
+*.swo
+*~
+
+*.code-workspace
